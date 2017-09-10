@@ -22,12 +22,12 @@
 > 			}
 > 		}
 - or, in `display set` form:
-
-`set event-options generate-event 10-MINUTE-TIMER time-interval 600`  
-`set event-options policy CHECK_MISSING_ROUTES events 10-MINUTE-TIMER`  
-`set event-options then event-script PR1097297-mitigation-simplified-op-script.slax`  
-`set event-options event-script file PR1097297-mitigation-simplified-op-script.slax`    
-
+```
+set event-options generate-event 10-MINUTE-TIMER time-interval 600  
+set event-options policy CHECK_MISSING_ROUTES events 10-MINUTE-TIMER  
+set event-options then event-script PR1097297-mitigation-simplified-op-script.slax  
+set event-options event-script file PR1097297-mitigation-simplified-op-script.slax
+```
 ----
 
 ## Final remarks:
