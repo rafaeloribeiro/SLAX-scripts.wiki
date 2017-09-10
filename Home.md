@@ -1,3 +1,3 @@
-h3. Welcome to the SLAX-scripts wiki!
+### Welcome to the SLAX-scripts wiki!
 
-1. PR1097297-mitigation-simplified-op-script.slax [Installation] notes.
+1. PR1097297-mitigation-simplified-op-script.slax [[Installation]] notes.
